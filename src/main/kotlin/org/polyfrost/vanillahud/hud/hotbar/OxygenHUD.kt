@@ -3,7 +3,7 @@ package org.polyfrost.vanillahud.hud.hotbar
 import org.polyfrost.oneconfig.api.config.v1.annotations.Checkbox
 import org.polyfrost.polyui.unit.Vec2
 
-class OxygenHUD() : HotbarHUDWrapper(Vec2(180f, 18f)) {
+class OxygenHUD : HotbarHUDWrapper(Vec2(180f, 18f)) {
     @Checkbox(title = "Link with Health Position")
     var healthLink: Boolean = false
 
